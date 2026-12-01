@@ -28,7 +28,7 @@ It was written for the CLINCH study of HIV-1 protease inhibitor design, where it
 ## Install
 
 ```bash
-git clone https://github.com/<your-account>/poseprint.git
+git clone https://github.com/ehsansyh/poseprint.git
 cd poseprint
 pip install -e .
 ```
